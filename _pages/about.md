@@ -61,22 +61,20 @@ Email: dong_li1@baylor.edu
 [05/2025] <strong>One paper is accepted by ACL 2025.</strong><br>
 [04/2025] <strong>One paper is accepted by IJCAI 2025.</strong><br>
 [04/2025] Two tutorials are accepted by IJCAI 2025.<br>
-<!--
+
+{% comment %}
 [12/2025] I will serve as a reviewer for IJCAI 2026 Survey Track.<br>
 [12/2025] I will serve as a reviewer for PAKDD 2026.<br>
-
 [10/2025] I will serve as a reviewer for ICASSP 2026.<br>
 [10/2025] I will serve as a PC member for WWW 2026.<br>
-
 [07/2025] I will serve as a PC member for AAAI 2026.<br>
 [07/2025] I will serve as a PC member for KDD 2026 (August cycle).<br>
-
 [03/2025] Our survey on Multi-Modal Foundation Models for Computational Pathology is available online (arXiv preprint, 2503.09091).<br>
 [01/2025] Our survey on Computational Pathology Foundation Models is available online (arXiv preprint, 2501.15724).<br>
 [01/2025] I will serve as the Web Chair for workshop ARRML @ SDM'25.<br>
 [01/2025] One tutorial is accepted by SDM 2025.<br>
 [01/2025] I will serve as a reviewer for ARR 2024.
--->
+{% endcomment %}
 
 
 Biography
